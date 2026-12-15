@@ -21,7 +21,7 @@ The project uses Power BI to transform raw datasets into meaningful visual insig
 - **Microsoft Power BI** – Dashboard development and data visualization
 - **Power Query** – Data cleaning and transformation
 - **DAX** – Calculated measures, time intelligence and analytical calculations
-- **Data Modelling** – Star schema and table relationships
+- **Data Modelling** – Galaxy schema and table relationships
 
 ## 📊 Dashboard Pages
 
