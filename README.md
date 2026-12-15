@@ -85,7 +85,8 @@ DAX was used to create analytical measures, rankings, percentage calculations an
 
 5. EV Market Insights
 
-<img width="1202" height="672" alt="EV_Market_Insights" src="https://github.com/user-attachments/assets/a0a46d71-b7a6-4537-b144-2da56358401b" />
+<img width="1195" height="672" alt="Screenshot 2026-12-01 214536" src="https://github.com/user-attachments/assets/6520ca0c-a339-48cb-89f0-535a233b52e4" />
+
 
 ## 📂 Repository Structure
 
